@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+out/
+data/
+templates.db
+*.sqlite
+*.db
+*.pth
+*.pt
+*.ckpt
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

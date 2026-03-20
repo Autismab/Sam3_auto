@@ -1,0 +1,67 @@
+[
+  {
+    "image": "E:/code/yolov10-main/datasets/Data/train/images/snake_2.jpg",
+    "defect_type": "1",
+    "boxes": [
+      {
+        "x1": 1.9,
+        "y1": 95.8,
+        "x2": 373.4,
+        "y2": 539.0,
+        "label": "positive"
+      }
+    ]
+  },
+  {
+    "image": "E:/code/yolov10-main/datasets/Data/train/images/snake_11.jpg",
+    "defect_type": "1",
+    "boxes": [
+      {
+        "x1": 41.1,
+        "y1": 36.4,
+        "x2": 515.8,
+        "y2": 373.6,
+        "label": "positive"
+      }
+    ]
+  },
+  {
+    "image": "E:/code/yolov10-main/datasets/Data/train/images/snake_63.jpg",
+    "defect_type": "1",
+    "boxes": [
+      {
+        "x1": 292.3,
+        "y1": 107.3,
+        "x2": 890.4,
+        "y2": 596.5,
+        "label": "positive"
+      }
+    ]
+  },
+  {
+    "image": "E:/code/yolov10-main/datasets/Data/train/images/snake_100.jpg",
+    "defect_type": "1",
+    "boxes": [
+      {
+        "x1": 17.7,
+        "y1": 85.7,
+        "x2": 334.6,
+        "y2": 269.5,
+        "label": "positive"
+      }
+    ]
+  },
+  {
+    "image": "E:/code/yolov10-main/datasets/Data/train/images/snake_86.jpg",
+    "defect_type": "1",
+    "boxes": [
+      {
+        "x1": 51.4,
+        "y1": 28.4,
+        "x2": 495.2,
+        "y2": 301.4,
+        "label": "positive"
+      }
+    ]
+  }
+]
